@@ -1,0 +1,32 @@
+# Visual Studio user state and caches
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.VC.db
+*.VC.db-shm
+*.VC.db-wal
+ipch/
+
+# Build output
+build/
+x64/
+Debug/
+Release/
+*.obj
+*.exe
+*.pdb
+*.ilk
+*.ipdb
+*.iobj
+*.tlog/
+*.lastbuildstate
+
+# Local benchmark runs; the checked publication measurement is retained
+/docs/benchmark*.csv
+!/docs/benchmark-results.csv
+
+# Operating-system files
+.DS_Store
+Thumbs.db

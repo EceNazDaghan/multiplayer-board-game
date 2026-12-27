@@ -1,0 +1,8 @@
+* text=auto
+# Preserve original application source bytes, including line endings.
+src/** -text
+include/** -text
+*.sln -text
+*.vcxproj -text
+*.filters -text
+*.pdf binary

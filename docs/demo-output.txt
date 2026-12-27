@@ -1,0 +1,58 @@
+
+====================================================
+ROUND 1
+Starting Player: Ali
+Dice Roll: 3
+Counting: Ali(1) -> Ayse(2) -> Mehmet(3)
+Eliminated Player: Mehmet (#3)
+Remaining Players: 4
+Active circular list (from current):
+Zeynep (#4) -> Can (#5) -> Ali (#1) -> Ayse (#2) -> [Back to Zeynep]
+Next Starting Player: Zeynep
+
+====================================================
+ROUND 2
+Starting Player: Zeynep
+Dice Roll: 2
+Counting: Zeynep(1) -> Can(2)
+Eliminated Player: Can (#5)
+Remaining Players: 3
+Active circular list (from current):
+Ali (#1) -> Ayse (#2) -> Zeynep (#4) -> [Back to Ali]
+Next Starting Player: Ali
+
+====================================================
+ROUND 3
+Starting Player: Ali
+Dice Roll: 4
+Counting: Ali(1) -> Ayse(2) -> Zeynep(3) -> Ali(4)
+Eliminated Player: Ali (#1)
+Remaining Players: 2
+Active circular list (from current):
+Ayse (#2) -> Zeynep (#4) -> [Back to Ayse]
+Next Starting Player: Ayse
+
+====================================================
+ROUND 4
+Starting Player: Ayse
+Dice Roll: 1
+Counting: Ayse(1)
+Eliminated Player: Ayse (#2)
+Remaining Players: 1
+Active circular list (from current):
+Zeynep (#4) -> [Back to Zeynep]
+Final survivor: Zeynep
+
+==================== GAME OVER ====================
+Initial Players: 5
+Total Rounds: 4
+Eliminated: 4
+ELIMINATION HISTORY (chronological order, not finishing rank)
+Order  Round  ID    Dice  Player
+1      1      3     3     Mehmet
+2      2      5     2     Can
+3      3      1     4     Ali
+4      4      2     1     Ayse
+****************************************************
+CHAMPION: Zeynep (#4)
+****************************************************
